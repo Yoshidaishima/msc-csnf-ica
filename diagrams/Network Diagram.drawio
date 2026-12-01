@@ -1,9 +1,12 @@
 <mxfile host="app.diagrams.net" agent="Mozilla/5.0 (Macintosh; Intel Mac OS X 10.15; rv:153.0) Gecko/20100101 Firefox/153.0" version="29.3.8">
   <diagram name="Page-1" id="2pwhi5nhVN3LABKohSyO">
-    <mxGraphModel dx="2056" dy="2329" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+    <mxGraphModel dx="979" dy="1721" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
+        <mxCell id="q4WcAUfNoLInYguHszHv-29" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fontFamily=Helvetica;fontSize=11;fontColor=default;labelBackgroundColor=default;fillColor=none;" value="&lt;div&gt;&lt;br&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="270" width="450" x="690" y="410" as="geometry" />
+        </mxCell>
         <mxCell id="NkGdEuCZCCrfoQxblnZr-13" edge="1" parent="1" source="NkGdEuCZCCrfoQxblnZr-2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;startArrow=classic;startFill=1;" target="NkGdEuCZCCrfoQxblnZr-4" value="">
           <mxGeometry relative="1" as="geometry">
             <mxPoint x="170" y="60" as="targetPoint" />
@@ -271,6 +274,27 @@
         </mxCell>
         <mxCell id="NkGdEuCZCCrfoQxblnZr-117" parent="q4WcAUfNoLInYguHszHv-20" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontFamily=Helvetica;fontSize=11;fontColor=default;labelBackgroundColor=default;" value="&lt;div&gt;Wireless&lt;/div&gt;" vertex="1">
           <mxGeometry height="30" width="60" as="geometry" />
+        </mxCell>
+        <mxCell id="q4WcAUfNoLInYguHszHv-21" parent="1" style="strokeColor=#ffffff;sketch=0;html=1;pointerEvents=1;dashed=0;fillColor=#036897;strokeWidth=2;verticalLabelPosition=bottom;verticalAlign=top;align=center;outlineConnect=0;shape=mxgraph.cisco.switches.layer_3_switch;fontFamily=Helvetica;fontSize=11;fontColor=default;labelBackgroundColor=default;" value="" vertex="1">
+          <mxGeometry height="64" width="64" x="728" y="485" as="geometry" />
+        </mxCell>
+        <mxCell id="q4WcAUfNoLInYguHszHv-22" parent="1" style="strokeColor=#ffffff;sketch=0;html=1;pointerEvents=1;dashed=0;fillColor=#036897;strokeWidth=2;verticalLabelPosition=bottom;verticalAlign=top;align=center;outlineConnect=0;shape=mxgraph.cisco.switches.intelliswitch_stack;" value="" vertex="1">
+          <mxGeometry height="69" width="66" x="1040" y="485" as="geometry" />
+        </mxCell>
+        <mxCell id="q4WcAUfNoLInYguHszHv-23" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontFamily=Helvetica;fontSize=11;fontColor=default;labelBackgroundColor=default;" value="&lt;div&gt;Spine to Leaf Connections&lt;/div&gt;" vertex="1">
+          <mxGeometry height="30" width="150" x="840" y="440" as="geometry" />
+        </mxCell>
+        <mxCell id="q4WcAUfNoLInYguHszHv-24" edge="1" parent="1" source="q4WcAUfNoLInYguHszHv-21" style="edgeStyle=none;shape=connector;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;entryPerimeter=0;strokeColor=default;align=center;verticalAlign=middle;fontFamily=Helvetica;fontSize=11;fontColor=default;labelBackgroundColor=default;startArrow=classic;startFill=1;endArrow=classic;" target="q4WcAUfNoLInYguHszHv-22">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="q4WcAUfNoLInYguHszHv-27" edge="1" parent="1" style="edgeStyle=none;shape=connector;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;entryPerimeter=0;strokeColor=default;align=center;verticalAlign=middle;fontFamily=Helvetica;fontSize=11;fontColor=default;labelBackgroundColor=default;startArrow=classic;startFill=1;endArrow=classic;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="792" y="530" as="sourcePoint" />
+            <mxPoint x="1040" y="533" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="q4WcAUfNoLInYguHszHv-28" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontFamily=Helvetica;fontSize=11;fontColor=default;labelBackgroundColor=default;" value="&lt;div&gt;Leaves (stacks of L2 switches) should be connected to the spines multiple times using the uplinks on different switches in the stack. ECMP allows full use of total aggregate bandwidth (load balanced) and immediate failover in the event of a device malfunction. Switches in the stack should be daisy chained together in a ring using the proprietary stacking cables (fastest).&lt;/div&gt;" vertex="1">
+          <mxGeometry height="75" width="380" x="728" y="570" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
