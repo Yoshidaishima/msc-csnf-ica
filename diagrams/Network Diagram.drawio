@@ -1,6 +1,6 @@
 <mxfile host="app.diagrams.net" agent="Mozilla/5.0 (Macintosh; Intel Mac OS X 10.15; rv:153.0) Gecko/20100101 Firefox/153.0" version="29.3.8">
   <diagram name="Page-1" id="2pwhi5nhVN3LABKohSyO">
-    <mxGraphModel dx="979" dy="1721" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+    <mxGraphModel dx="1869" dy="2224" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
@@ -177,7 +177,7 @@
           <mxGeometry height="60" width="120" x="1121" y="280" as="geometry" />
         </mxCell>
         <mxCell id="NkGdEuCZCCrfoQxblnZr-122" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fontFamily=Helvetica;fontSize=11;fontColor=default;labelBackgroundColor=default;" value="&lt;div&gt;Wireless&lt;/div&gt;" vertex="1">
-          <mxGeometry height="160" width="240" x="1080" y="-360" as="geometry" />
+          <mxGeometry height="160" width="240" x="1121" y="-399.5" as="geometry" />
         </mxCell>
         <mxCell id="NkGdEuCZCCrfoQxblnZr-127" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontFamily=Helvetica;fontSize=11;fontColor=default;labelBackgroundColor=default;" value="Wireless&amp;nbsp;APs" vertex="1">
           <mxGeometry height="20" width="120" x="936.5" y="-270" as="geometry" />
@@ -194,20 +194,40 @@
         <mxCell id="q4WcAUfNoLInYguHszHv-5" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontFamily=Helvetica;fontSize=11;fontColor=default;labelBackgroundColor=default;" value="WLC" vertex="1">
           <mxGeometry height="20" width="60" x="679.5" y="-94" as="geometry" />
         </mxCell>
+        <mxCell id="q4WcAUfNoLInYguHszHv-40" edge="1" parent="1" source="q4WcAUfNoLInYguHszHv-6" style="edgeStyle=none;shape=connector;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=default;align=center;verticalAlign=middle;fontFamily=Helvetica;fontSize=11;fontColor=default;labelBackgroundColor=default;startArrow=classic;startFill=1;endArrow=classic;entryX=0;entryY=1;entryDx=0;entryDy=0;" target="NkGdEuCZCCrfoQxblnZr-122">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1170" y="-180" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
         <mxCell id="q4WcAUfNoLInYguHszHv-6" parent="1" style="strokeColor=#ffffff;sketch=0;html=1;pointerEvents=1;dashed=0;fillColor=#036897;strokeWidth=2;verticalLabelPosition=bottom;verticalAlign=top;align=center;outlineConnect=0;shape=mxgraph.cisco.wireless.wireless_transport;fontFamily=Helvetica;fontSize=11;fontColor=default;labelBackgroundColor=default;" value="" vertex="1">
           <mxGeometry height="34" width="47" x="1066" y="-172" as="geometry" />
+        </mxCell>
+        <mxCell id="q4WcAUfNoLInYguHszHv-43" edge="1" parent="1" source="q4WcAUfNoLInYguHszHv-7" style="edgeStyle=none;shape=connector;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=1;entryDx=0;entryDy=0;strokeColor=default;align=center;verticalAlign=middle;fontFamily=Helvetica;fontSize=11;fontColor=default;labelBackgroundColor=default;startArrow=classic;startFill=1;endArrow=classic;" target="NkGdEuCZCCrfoQxblnZr-122">
+          <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="q4WcAUfNoLInYguHszHv-7" parent="1" style="strokeColor=#ffffff;sketch=0;html=1;pointerEvents=1;dashed=0;fillColor=#036897;strokeWidth=2;verticalLabelPosition=bottom;verticalAlign=top;align=center;outlineConnect=0;shape=mxgraph.cisco.wireless.wireless_transport;fontFamily=Helvetica;fontSize=11;fontColor=default;labelBackgroundColor=default;" value="" vertex="1">
           <mxGeometry height="34" width="47" x="1066" y="-100.5" as="geometry" />
         </mxCell>
+        <mxCell id="q4WcAUfNoLInYguHszHv-44" edge="1" parent="1" source="q4WcAUfNoLInYguHszHv-8" style="edgeStyle=none;shape=connector;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=1;entryDx=0;entryDy=0;strokeColor=default;align=center;verticalAlign=middle;fontFamily=Helvetica;fontSize=11;fontColor=default;labelBackgroundColor=default;startArrow=classic;startFill=1;endArrow=classic;" target="NkGdEuCZCCrfoQxblnZr-122">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
         <mxCell id="q4WcAUfNoLInYguHszHv-8" parent="1" style="strokeColor=#ffffff;sketch=0;html=1;pointerEvents=1;dashed=0;fillColor=#036897;strokeWidth=2;verticalLabelPosition=bottom;verticalAlign=top;align=center;outlineConnect=0;shape=mxgraph.cisco.wireless.wireless_transport;fontFamily=Helvetica;fontSize=11;fontColor=default;labelBackgroundColor=default;" value="" vertex="1">
           <mxGeometry height="34" width="47" x="973" y="-168.5" as="geometry" />
+        </mxCell>
+        <mxCell id="q4WcAUfNoLInYguHszHv-41" edge="1" parent="1" source="q4WcAUfNoLInYguHszHv-9" style="edgeStyle=none;shape=connector;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=1;entryDx=0;entryDy=0;strokeColor=default;align=center;verticalAlign=middle;fontFamily=Helvetica;fontSize=11;fontColor=default;labelBackgroundColor=default;startArrow=classic;startFill=1;endArrow=classic;" target="NkGdEuCZCCrfoQxblnZr-122">
+          <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="q4WcAUfNoLInYguHszHv-9" parent="1" style="strokeColor=#ffffff;sketch=0;html=1;pointerEvents=1;dashed=0;fillColor=#036897;strokeWidth=2;verticalLabelPosition=bottom;verticalAlign=top;align=center;outlineConnect=0;shape=mxgraph.cisco.wireless.wireless_transport;fontFamily=Helvetica;fontSize=11;fontColor=default;labelBackgroundColor=default;" value="" vertex="1">
           <mxGeometry height="34" width="47" x="1160" y="-103" as="geometry" />
         </mxCell>
+        <mxCell id="q4WcAUfNoLInYguHszHv-39" edge="1" parent="1" source="q4WcAUfNoLInYguHszHv-10" style="edgeStyle=none;shape=connector;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=1;entryDx=0;entryDy=0;strokeColor=default;align=center;verticalAlign=middle;fontFamily=Helvetica;fontSize=11;fontColor=default;labelBackgroundColor=default;startArrow=classic;startFill=1;endArrow=classic;" target="NkGdEuCZCCrfoQxblnZr-122">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
         <mxCell id="q4WcAUfNoLInYguHszHv-10" parent="1" style="strokeColor=#ffffff;sketch=0;html=1;pointerEvents=1;dashed=0;fillColor=#036897;strokeWidth=2;verticalLabelPosition=bottom;verticalAlign=top;align=center;outlineConnect=0;shape=mxgraph.cisco.wireless.wireless_transport;fontFamily=Helvetica;fontSize=11;fontColor=default;labelBackgroundColor=default;" value="" vertex="1">
           <mxGeometry height="34" width="47" x="973" y="-239.5" as="geometry" />
+        </mxCell>
+        <mxCell id="q4WcAUfNoLInYguHszHv-42" edge="1" parent="1" source="q4WcAUfNoLInYguHszHv-11" style="edgeStyle=none;shape=connector;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=1;entryDx=0;entryDy=0;strokeColor=default;align=center;verticalAlign=middle;fontFamily=Helvetica;fontSize=11;fontColor=default;labelBackgroundColor=default;startArrow=classic;startFill=1;endArrow=classic;" target="NkGdEuCZCCrfoQxblnZr-122">
+          <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="q4WcAUfNoLInYguHszHv-11" parent="1" style="strokeColor=#ffffff;sketch=0;html=1;pointerEvents=1;dashed=0;fillColor=#036897;strokeWidth=2;verticalLabelPosition=bottom;verticalAlign=top;align=center;outlineConnect=0;shape=mxgraph.cisco.wireless.wireless_transport;fontFamily=Helvetica;fontSize=11;fontColor=default;labelBackgroundColor=default;" value="" vertex="1">
           <mxGeometry height="34" width="47" x="1160" y="-35" as="geometry" />
@@ -307,6 +327,15 @@
         </mxCell>
         <mxCell id="q4WcAUfNoLInYguHszHv-34" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontFamily=Helvetica;fontSize=11;fontColor=default;labelBackgroundColor=default;" value="&lt;div&gt;L2 Switch Stacks&lt;/div&gt;" vertex="1">
           <mxGeometry height="30" width="150" x="1330" y="440" as="geometry" />
+        </mxCell>
+        <mxCell id="q4WcAUfNoLInYguHszHv-35" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontFamily=Helvetica;fontSize=22;fontColor=default;labelBackgroundColor=none;rotation=-25;" value="&lt;font style=&quot;color: light-dark(rgb(0, 0, 0), rgb(255, 0, 0));&quot;&gt;WRONG&lt;/font&gt;" vertex="1">
+          <mxGeometry height="40" width="90" x="870" y="470" as="geometry" />
+        </mxCell>
+        <mxCell id="q4WcAUfNoLInYguHszHv-36" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontFamily=Helvetica;fontSize=11;fontColor=light-dark(#000000,#FF0000);labelBackgroundColor=default;" value="&quot;Spine-Leaf&quot; topology has L3 Spine switches then L3 Leaf Switches then L2 access layer switches" vertex="1">
+          <mxGeometry height="30" width="190" x="820" y="540" as="geometry" />
+        </mxCell>
+        <mxCell id="q4WcAUfNoLInYguHszHv-37" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontFamily=Helvetica;fontSize=30;fontColor=default;labelBackgroundColor=none;" value="&lt;div&gt;Two Tier Collapsed Core Partial mesh&lt;/div&gt;" vertex="1">
+          <mxGeometry height="30" width="520" x="40" y="-352" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
