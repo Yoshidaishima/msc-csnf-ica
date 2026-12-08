@@ -34,7 +34,7 @@
           <mxGeometry height="69" width="78" x="100" y="-150" as="geometry" />
         </mxCell>
         <mxCell id="NkGdEuCZCCrfoQxblnZr-28" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;div&gt;ISP End Device&lt;/div&gt;" vertex="1">
-          <mxGeometry height="20" width="87" x="321" y="-20" as="geometry" />
+          <mxGeometry height="20" width="87" x="321" y="-40" as="geometry" />
         </mxCell>
         <mxCell id="NkGdEuCZCCrfoQxblnZr-34" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="NEEDED?" vertex="1">
           <mxGeometry height="30" width="80" x="100" y="-180" as="geometry" />
@@ -328,6 +328,9 @@
         </mxCell>
         <mxCell id="q4WcAUfNoLInYguHszHv-66" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontFamily=Helvetica;fontSize=11;fontColor=default;labelBackgroundColor=default;" value="&lt;div&gt;Use Two tier collaped core for cost savings&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;core and distribution layers are collapsed into one&lt;/div&gt;" vertex="1">
           <mxGeometry height="30" width="320" x="549.5" y="475" as="geometry" />
+        </mxCell>
+        <mxCell id="q4WcAUfNoLInYguHszHv-67" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;div&gt;Cisco NG Firewall?&lt;/div&gt;" vertex="1">
+          <mxGeometry height="20" width="121" x="319" y="-20" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
