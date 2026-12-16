@@ -1,0 +1,45 @@
+hostname SRV-SW1
+
+ip routing
+
+vlan 50
+
+interface Loopback0
+
+ ip address 10.255.255.61 255.255.255.255
+
+interface Gi1/1/1
+
+ no switchport
+
+ ip address 10.255.61.2 255.255.255.252
+
+interface Gi1/1/2
+
+ no switchport
+
+ ip address 10.255.61.6 255.255.255.252
+
+interface range Gi1/0/1 - 22
+
+ switchport mode access
+
+ switchport access vlan 50
+
+ spanning-tree portfast
+
+interface vlan 50
+
+ ip address 10.10.50.1 255.255.255.0
+
+router ospf 1
+
+ router-id 10.255.255.61
+
+ network 10.0.0.0 0.255.255.255 area 0
+
+ passive-interface vlan 50
+
+ maximum-paths 4
+
+end

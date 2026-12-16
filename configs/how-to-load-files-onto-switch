@@ -1,0 +1,7 @@
+How to load a file into a switch
+
+- Click the switch, then open its Config tab.
+- Under Global → Settings, find the Running Config section and click Merge. (In some versions it's called Load.)
+- Choose the matching file, e.g. CORE-A.txt for Core A. The switch applies every line at once.
+- Check it worked: open the CLI tab and run show running-config, or show ip interface brief.
+- Save it: in the CLI, type copy running-config startup-config, or click Save under NVRAM on the same Settings page.
