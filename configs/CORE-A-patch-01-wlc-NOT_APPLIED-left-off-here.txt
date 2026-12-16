@@ -1,0 +1,6 @@
+en
+config terminal
+interface Gi1/0/7
+ switchport mode trunk
+ switchport trunk native vlan 60
+ switchport trunk allowed vlan 40,42,45,60

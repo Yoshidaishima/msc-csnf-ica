@@ -38,3 +38,25 @@ interface vlan 99
 exit
 ip default-gateway 10.10.99.1
 end
+
+enable
+configure terminal
+interface range Fa0/1 - 16
+ switchport mode access
+ switchport access vlan 20
+ spanning-tree portfast
+interface range Fa0/17 - 20
+ switchport mode access
+ switchport access vlan 30
+ spanning-tree portfast
+interface range Fa0/21 - 24
+ switchport mode access
+ switchport access vlan 60
+ spanning-tree portfast
+end
+write memory
+
+enable
+configure terminal
+interface range Fa0/1 - 24
+ spanning-tree bpduguard enable
