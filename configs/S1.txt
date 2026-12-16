@@ -1,0 +1,40 @@
+hostname S1
+vlan 20
+ exit
+vlan 25
+ exit
+vlan 30
+ exit
+vlan 40
+ exit
+vlan 42
+ exit
+vlan 45
+ exit
+vlan 60
+ exit
+vlan 99
+ exit
+interface Fa0/1
+ switchport mode access
+ switchport access vlan 20
+ spanning-tree portfast
+interface Fa0/2
+ switchport mode access
+ switchport access vlan 30
+ spanning-tree portfast
+interface Fa0/3
+ switchport mode access
+ switchport access vlan 60
+ spanning-tree portfast
+interface Gi0/1
+ description Uplink to CORE-A Gi1/0/4
+ switchport mode trunk
+interface Gi0/2
+ description Uplink to CORE-B Gi1/0/4
+ switchport mode trunk
+interface vlan 99
+ ip address 10.10.99.10 255.255.255.192
+exit
+ip default-gateway 10.10.99.1
+end
